@@ -1,0 +1,3 @@
+A kezdetben kapott projekt nem volt teljes, hiszen Google Sign-In-t is használ, amelyet nekünk kellett elkészítenünk. Pontosabban a kód már el volt készítve, azonban egy fájl hiányzott (**google-service.json**). Enélkül a program nem volt hajlandó lefordulni, ezért ezt nekünk kellett kigeneráltatnunk. Mivel egyikünk sem foglalkozott még ilyen mélyen az Android alapú szoftverfejlesztéssel, ezért utána kellett járnunk, hogy pontosan milyen ennek a fájlnak a felépítése, miket tartalmaz és milyen technológiák kellenek hozzá.
+
+Elkészítette: Varga Ádám (github: zsomii) 
