@@ -9,8 +9,8 @@ A feladatok két nagy csoportra bonthatóak. Az egyes feladatok mellett megadtun
 * Build keretrendszer beüzemelése, ha még nincs (Maven, Gradle...)
 * CI beüzemelése, ha még nincs (Travis, AppVeyor...)
 * Statikus analízis eszköz futtatása és jelzett hibák javítása (SonarQube, FindBugs, VS Code Analyzer, Codacy, Coverity Scan...). Mivel az eszközök rengeteg hibát és figyelmeztetést találhatnak, ezért elég azok egy részét megvizsgálni és javítani.
-*Manuális kód átvizsgálás elvégzése az alkalmazás egy részére (GitHub, Gerrit...)
-*Deployment segítése (Docker, Vagrant...)
+* Manuális kód átvizsgálás elvégzése az alkalmazás egy részére (GitHub, Gerrit...)
+* Deployment segítése (Docker, Vagrant...)
 
 
 **Tesztelés**
